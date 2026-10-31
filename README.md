@@ -1,5 +1,5 @@
 # Currently reading
-* "The Three-Body Problem" (rereading) - the first book in the "The Three-Body Problem" book series by Cixin Liu
+* "The Dark Forest" - the second book in the "The Three-Body Problem" book series by Cixin Liu
 * "HjerneRo" by Martin Riis Kastrup and Mads Vangsgaard Hyldig
 * "Sandman The Deluxe Edition Book 1" by Neil Gaiman and Sam Kieth
 
@@ -9,18 +9,18 @@
 ## Books that I own, but have not read yet
 * Perhaps reread the first many books in the "Dragonlance" series - in the beginning primarily by Tracy Hickman and Margaret Weis 
 * "Rød mand/sort mand" by Kim Leine
-* "The Dark Forest" and "Death's End" - book 2 and 3 in the "The Three-Body Problem" book series by Cixin Liu
+* "Death's End" - book 2 and 3 in the "The Three-Body Problem" book series by Cixin Liu
 * "Dette fremmede i mig" by Orhan Pamuk
 * "Den guddommelige komedie" by Ditlev Tamm og Alexander Tovborg
+* "Circe" by Madeline Miller
 
 ## Books that I want to buy
 * "The Books of Earthsea - The Complete Illustrated Edition" by Ursula K. Le Guin (I've read the first three books a couple of times as a child)
 * "Six of Crows" by Leigh Bardugo
-* "Circe" by Madeline Miller
 * "Tomorrow, and Tomorrow, and Tomorrow" by Gabrielle Zevin
 * Garrett Files Series by Glen Cook
-* "Piranesi by Susanna Clark
-* "The Sword of Kaigen by M. L. Wang
+* "Piranesi" by Susanna Clark
+* "The Sword of Kaigen" by M. L. Wang
 * "The Spear Cuts Through Water" by Simon Jimenez
 * "The Grace of Kings" - book 1 in the "Dandelion Dynasty" Series - by Ken Liu
 * "We Are Legion (We Are Bob)" - book 1 in the "Bobiverse" Series - by Dennis E. Taylor
@@ -32,6 +32,7 @@
 The last couple of years and which I can remember. The years might also be wrong :).
 
 ## 2026
+* "The Three-Body Problem" (rereading) - the first book in the "The Three-Body Problem" book series by Cixin Liu
 * "Carl's Doomsday Scenario" - book 2 in the "Dungeon Crawler Carl" series - by Matt Dinniman
 * "The Will of The Many" - book 1 in the "The Hierarchy" series - James Islington
 * "Light Bringer" - book 6 in the "Red Rising Saga" - by Pierce Brown
