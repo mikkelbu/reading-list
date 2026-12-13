@@ -25,6 +25,16 @@
 * "The Grace of Kings" - book 1 in the "Dandelion Dynasty" Series - by Ken Liu
 * "We Are Legion (We Are Bob)" - book 1 in the "Bobiverse" Series - by Dennis E. Taylor
 * "Speaker for the Dead" by Orson Scott Card
+* "Shōgun" by James Clavell
+* "Lonesome Dove" by Larry McMurtry
+* "The Sun Eater" series by Christopher Ruocchio
+* "Designing Data-Intensive Applications" by Martin Kleppmann
+* "The Kaiju Preservation Society" by John Scalzi
+* "Sixteen Ways to Defend a Walled City" by K.J. Parker
+* "Blood Over Bright Haven" by M. L. Wang
+* "The Buffalo Hunter Hunter" by Stephen Graham Jones
+* "Between Two Fires" by Christopher Buehlman
+* "11/22/63" by Stephen King
 * ...
 
 # Books that I've read
